@@ -1,19 +1,12 @@
 import React from "react";
-import Home from "./componenents/Home";
-import Title from "./componenents/Title";
-import { User } from "./componenents/User";
-import Conditional from "./componenents/Conditional";
+import Primary from "./componenents/Primary";
+
 
 const App=() => {
   
     return (
         <div>
-            {/* <HOME></HOME>*/}
-            {/*<User></User >*/}
-
-            <Conditional></Conditional>
-                     
-                   
+            <Primary></Primary>
         </div>
         
     )
